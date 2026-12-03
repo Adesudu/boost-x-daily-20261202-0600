@@ -1,3 +1,4 @@
+// main.ts — entrypoint: reads POSTS.json and copies it byte-for-byte to the output directory.
 // Boost-posts entry for make.fun (Node 22, standard library only).
 //
 // The entry itself is four quote posts on X, each answering a different one of
